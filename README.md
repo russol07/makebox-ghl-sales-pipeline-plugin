@@ -2,7 +2,7 @@
 
 Your deals on one board: what is open, what is stuck and what to do next.
 
-You get the full MakeBox connection to GoHighLevel with this plugin, not only deals. One MakeBox plan covers every MakeBox plugin for GoHighLevel. [See them all](https://makebox.ai/gohighlevel-plugins).
+You get all MakeBox tools for GoHighLevel with this plugin, not only deals: more than 700 actions across your CRM. One MakeBox plan covers all the tools and every MakeBox plugin for GoHighLevel. [See them all](https://makebox.ai/gohighlevel-plugins).
 
 ## What you can do
 

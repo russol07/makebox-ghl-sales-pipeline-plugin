@@ -2,7 +2,7 @@
   "name": "makebox-ghl-sales-pipeline",
   "displayName": "Sales Pipeline for GoHighLevel",
   "version": "0.1.0",
-  "description": "See your GoHighLevel deals on a board, find the ones that are stuck, get the next step for each deal, and move, update or close deals after you approve the exact change. Includes the full MakeBox connection to GoHighLevel, not only deals: contacts, conversations, calendars, workflows, invoices, emails, social posts, AI agents and more. One MakeBox plan covers all MakeBox plugins for GoHighLevel.",
+  "description": "See your GoHighLevel deals on a board, find the ones that are stuck, get the next step for each deal, and move, update or close deals after you approve the exact change. You get all MakeBox tools for GoHighLevel, not only deals: more than 700 actions for contacts, conversations, calendars, workflows, invoices, emails, social posts, AI agents and more. One MakeBox plan covers all the tools and all MakeBox plugins for GoHighLevel.",
   "author": {
     "name": "MakeBox AI",
     "email": "sales@makebox.ai",
@@ -41,7 +41,16 @@
     "highlevel",
     "leadconnector",
     "gohighlevel mcp",
+    "ghl mcp",
     "gohighlevel ai",
+    "ghl ai",
+    "gohighlevel api",
+    "gohighlevel integration",
+    "gohighlevel automation",
+    "high level crm",
+    "agency crm",
+    "crm assistant",
+    "crm automation",
     "crm",
     "makebox"
   ]
