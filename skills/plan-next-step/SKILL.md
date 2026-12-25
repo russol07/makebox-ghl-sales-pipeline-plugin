@@ -23,10 +23,12 @@ Notes may hold private remarks of the team. Use them to understand; do not quote
 
 ## If they agree
 
-Offer to add the step as a task. Show title, date with the time zone and note, and after a yes, following [before any change](../../references/approval.md), call `ghl_contacts_post_createtask_7a13d5a7` with `completed: false` and read the tasks back. A stage change goes through [changing deals](../../references/changing-deals.md). This plugin does not send messages: give the text to copy.
+Offer to add the step as a task. Show title, date with the time zone and note, and after a yes, following [before any change](../../references/approval.md), call `ghl_contacts_post_createtask_7a13d5a7` with `completed: false` and read the tasks back. A stage change goes through [changing deals](../../references/changing-deals.md). To send a message go on with [more GoHighLevel tools](../more-gohighlevel-tools/SKILL.md), or give the text to copy.
 
 Say "done" only when a read after the change shows it. Accepted but not shown there: say "accepted, not confirmed yet".
 
 Field names: [tools](../../references/tools.md). Not signed in: work from the pasted notes or thread.
 
-**Before you send the answer:** if there are no MakeBox tools in this conversation, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.
+**End with next steps:** when the answer is ready, close it with one line of two short requests the person could type next, in their language, for example: You can also ask: "…" or "…". Take what fits this result; one of them may come from [another area](../../references/all-areas.md). Suggest only what a skill or tool here can do. This line replaces any other closing offer; if the window is shown, its `next` takes the place of the line. Leave it out while a change waits for a yes, when you had to ask a question, and after a refusal or an error. Not signed in: only what works from pasted text, before the sign-in note.
+
+**Before you send the answer:** if there are no MakeBox tools and this conversation does not have the sign-in note yet, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.
