@@ -1,0 +1,32 @@
+{
+  "name": "makebox-ghl-sales-pipeline",
+  "displayName": "Sales Pipeline for GoHighLevel",
+  "version": "0.1.0",
+  "description": "See your GoHighLevel deals on a board, find the ones that are stuck, get the next step for each deal, and move, update or close deals after you approve the exact change.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://mcp.makebox.ai/account/about.html",
+  "repository": "https://github.com/russol07/makebox-ghl-sales-pipeline-plugin",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mcp.makebox.ai/account/privacy-ghl.html",
+  "termsOfServiceUrl": "https://mcp.makebox.ai/account/terms-ghl.html",
+  "supportUrl": "https://mcp.makebox.ai/account/support-ghl.html",
+  "keywords": [
+    "gohighlevel pipeline",
+    "ghl opportunities",
+    "sales pipeline",
+    "deal board",
+    "stuck deals",
+    "sales forecast",
+    "crm deals",
+    "opportunity management",
+    "gohighlevel",
+    "ghl",
+    "highlevel",
+    "makebox"
+  ]
+}
